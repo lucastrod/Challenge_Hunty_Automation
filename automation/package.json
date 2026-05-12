@@ -1,0 +1,30 @@
+{
+  "name": "automation",
+  "version": "1.0.0",
+  "description": "QA automation suite for the Talent Acquisition challenge (Playwright + Cucumber).",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js features/smoke",
+    "test:regression": "cucumber-js features/regression",
+    "bridge": "node support/candidateWhatsApp.js",
+    "reset:db": "node support/resetDb.js",
+    "report": "allure generate ./allure-results --clean -o ./allure-report && allure open ./allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.8.3",
+    "@cucumber/html-formatter": "^23.1.0",
+    "@playwright/test": "^1.59.1",
+    "allure-commandline": "^2.40.0",
+    "allure-cucumberjs": "^3.8.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.7"
+  }
+}

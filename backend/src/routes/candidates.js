@@ -39,9 +39,14 @@ router.post('/', async (req, res) => {
       `en relación a la vacante *${vacancy.name}*.\n\n` +
       `¿Te gustaría iniciar el proceso de selección?`;
 
-    await sendButtonMessage(phone, message, ['Acepto', 'No acepto']);
+    try {
+      await sendButtonMessage(phone, message, ['Acepto', 'No acepto']);
+    } catch (waErr) {
+      console.warn('[API] WhatsApp message failed (candidate still created):', waErr.message);
+    }
 
     res.status(201).json(candidate);
+
   } catch (err) {
     console.error('[API] Error creating candidate:', err);
     res.status(500).json({ error: 'Failed to create candidate' });

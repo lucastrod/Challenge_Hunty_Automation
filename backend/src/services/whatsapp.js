@@ -161,7 +161,7 @@ export function connectToWhatsApp() {
     authStrategy: new LocalAuth({ dataPath: SESSION_DIR }),
     puppeteer: {
       headless: true,
-      executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+
       args: [
         '--no-sandbox',
         '--disable-setuid-sandbox',

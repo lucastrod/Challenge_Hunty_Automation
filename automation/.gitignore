@@ -1,0 +1,7 @@
+node_modules/
+candidate-session/
+reports/
+cucumber-report.json
+cucumber-results.json
+cucumber-run*.log
+.DS_Store

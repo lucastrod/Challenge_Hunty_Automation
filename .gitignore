@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# WhatsApp Sessions
+candidate-session/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Test reports
+allure-results/
+allure-report/
+reports/
+test-results/
+playwright-report/
+
+# OS files
+.DS_Store
+Thumbs.db
